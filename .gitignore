@@ -1,0 +1,14 @@
+out/
+*.cab
+*.bin
+*.img
+*.ova
+*.vmdk
+*.iso
+*.raw
+*.ovf
+*.jks
+*.apk
+*.idsig
+*.log
+native-work/
